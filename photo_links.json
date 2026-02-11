@@ -1,0 +1,16 @@
+{
+  "property_location": "Marathonodromou 139, Marousi, Athens, Greece",
+  "photos": [
+    {"id": 5, "filename": "Good Evening Uncle Alex.jpg", "url": "file:///C:/Users/alexz/OneDrive/Pictures/Greek%20House/Best%20of%20Marathonodromou/Good%20Evening%20Uncle%20Alex.jpg", "description": "Waiting for Uncle Alex to Join Us", "category": "main", "added_date": "2026-02-09T14:45:46.432Z"},
+    {"id": 10, "filename": "Ripe Fis.jpg", "url": "file:///C:/Users/alexz/OneDrive/Pictures/Greek%20House/Best%20of%20Marathonodromou/Ripe%20Fis.jpg", "description": "In the summer heat, the figs ripen and open.", "category": "main", "added_date": "2026-02-09T14:45:46.432Z"},
+    {"id": 11, "filename": "Rippening Pistachios.jpg", "url": "file:///C:/Users/alexz/OneDrive/Pictures/Greek%20House/Best%20of%20Marathonodromou/Rippening%20Pistachios.jpg", "description": "My grandfather planted pistachios in the 70s. They are ripening in the summer.", "category": "main", "added_date": "2026-02-09T14:45:46.432Z"}
+  ],
+  "categories": {
+    "main": "Featured/primary images",
+    "exterior": "Outside and property views",
+    "interior": "Rooms and indoor spaces",
+    "amenities": "Pool, patio, kitchen, etc.",
+    "views": "Amazing views from the property",
+    "extras": "Other scenic or party-related photos"
+  }
+}
